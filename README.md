@@ -14,6 +14,7 @@ pass: 12345678
 # BahasaKita — Ruang belajar adaptif
 
 Aplikasi React + Vite dengan Supabase Auth dan API Express. Mendukung siswa SD, SMP, dan SMA, asesmen adaptif, materi belajar, kamus visual, profil/foto, progres, serta pengelolaan konten oleh admin.
+Aplikasi ini mendukung anak anak yang memiliki kekurangan dalam fisik seperti tunarungu agar bisa belajar dan mengikuti materi formal dengan lingkungan belajar yang mendukung.
 
 ## Menjalankan
 
